@@ -1,6 +1,6 @@
 # Édition DevFest Toulouse 2026
 
-Jeudi 19 novembre 2026, 12:00 – 12:45, salle Agora, en remplacement de la conférence de Julien Briault. Ce fichier ne contient que ce qui change par rapport au deck de `docs/contenu/` (syntaxe dans `docs/contenu/README.md`, « Les éditions »).
+Jeudi 19 novembre 2026, 12:00 – 12:45, salle Agora, en remplacement de la conférence de Julien Briault. L'enregistrement est en ligne sur la chaîne YouTube GDG France : https://www.youtube.com/watch?v=6li9EixDRbY. Ce fichier ne contient que ce qui change par rapport au deck de `docs/contenu/` (syntaxe dans `docs/contenu/README.md`, « Les éditions »).
 
 ## title
 rubrique : Changement de programme
