@@ -7,6 +7,7 @@ import moteurs from '../../docs/contenu/04-moteurs.md?raw';
 import plateforme from '../../docs/contenu/05-plateforme.md?raw';
 import usages from '../../docs/contenu/06-usages.md?raw';
 import conclusion from '../../docs/contenu/07-conclusion.md?raw';
+import aidd from '../../docs/contenu/editions/aidd.md?raw';
 import devfest from '../../docs/contenu/editions/devfest.md?raw';
 import lexique from '../../docs/contenu/lexique.md?raw';
 import { applyEdition } from './edition';
@@ -27,13 +28,13 @@ const FILES: [string, string][] = [
 ];
 
 // The editions: the same talk given elsewhere, each file holding only what changes (see ./edition.ts)
-const EDITIONS: Record<string, string> = { devfest };
+const EDITIONS: Record<string, string> = { devfest, aidd };
 
 export const EDITION_NAMES = Object.keys(EDITIONS);
 
 /** How the presenter names each edition; the deck without edition is the Capitole du Libre talk. */
 export const DEFAULT_EDITION_LABEL = 'Capitole du Libre';
-export const EDITION_LABELS: Record<string, string> = { devfest: 'DevFest Toulouse' };
+export const EDITION_LABELS: Record<string, string> = { devfest: 'DevFest Toulouse', aidd: 'AIDD' };
 
 /** The slides of the deck, or of one of its editions. */
 export const contentSlides = (edition?: string) => {
