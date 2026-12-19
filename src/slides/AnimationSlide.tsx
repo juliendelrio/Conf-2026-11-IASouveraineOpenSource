@@ -25,7 +25,7 @@ type SceneSpec = {
   beats: (sections: SceneSection[]) => number[];
   /**
    * Per beat, the length of the loop played while waiting for the next click (none: the scene freezes). The scene
-   * must be periodic over that length, plus 5 frames (the presenter jumps back slightly early), by the end of the beat.
+   * must be periodic over that length by the end of the beat: the presenter plays its last `loop` frames over and over.
    */
   loops?: (number | undefined)[];
 };
